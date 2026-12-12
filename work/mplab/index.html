@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Wound-Rotor Synchronous Machine Testing — MPLab, Columbia | Shivam Gaind</title>
-<meta name="description" content="Graduate research at Columbia University's Motor Drives and Power Electronics Laboratory: wound-rotor synchronous machine testing, drive-side instrumentation, data acquisition, and experimental validation against MATLAB/Simulink models." />
+<title>Physics-Informed Neural Networks for Motor Modeling — MPLab, Columbia | Shivam Gaind</title>
+<meta name="description" content="Graduate research at Columbia University's Motor Drives and Power Electronics Laboratory: physics-informed neural networks for magnetic flux, torque and differential inductance estimation." />
 <meta name="theme-color" content="#06080a" />
 <link rel="canonical" href="https://www.shivamgaind.com/work/mplab/" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Wound-Rotor Synchronous Machine Testing — MPLab, Columbia" />
+<meta property="og:title" content="Physics-Informed Neural Networks for Motor Modeling — MPLab, Columbia" />
 <meta property="og:description" content="Current graduate research on electric machines, motor drives and power electronics at Columbia Engineering." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2306080a'/%3E%3Cpath d='M2 16c4 0 4-9 8-9s4 18 8 18 4-9 8-9 4 4 4 4' fill='none' stroke='%233ee0bd' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
 <script>document.documentElement.classList.add("js");</script>
@@ -48,21 +48,22 @@
   <div class="wrap">
     <a class="cs-back" href="/#work"><span class="arw" aria-hidden="true">←</span> All work</a>
     <p class="kicker" style="margin-bottom:1.1rem">Current research · 01</p>
-    <h1>Wound-Rotor Synchronous Machine Testing</h1>
+    <h1>Physics-Informed Neural Networks for Motor Modeling</h1>
     <p class="sub">
-      Graduate research in Columbia University's Motor Drives and Power Electronics Laboratory —
-      putting a wound-rotor synchronous machine on a bench, measuring what it actually does, and
-      holding the model to account against it.
+      Graduate research in Columbia University's Motor Drives and Power Electronics Laboratory. I am developing physics-informed models of nonlinear motor behavior, connecting data-driven prediction with electromagnetic constraints and experimental validation.
     </p>
     <div class="cs-meta">
       <div><span class="k">Role</span><span class="v">Graduate Researcher</span></div>
       <div><span class="k">Laboratory</span><span class="v">MPLab · Columbia University</span></div>
       <div><span class="k">Period</span><span class="v">Fall 2026 — Present</span></div>
-      <div><span class="k">Toolchain</span><span class="v">MATLAB / Simulink · DAQ</span></div>
+      <div><span class="k">Toolchain</span><span class="v">Python · PyTorch · MATLAB / Simulink</span></div>
     </div>
   </div>
 </section>
 
+<section class="section" style="padding-top:0"><div class="wrap"><div class="sec-head"><p class="kicker">Modeling research</p><h2>Learning the machine without losing the physics.</h2><p class="lede">A nonlinear motor model needs to capture how magnetic flux changes with operating conditions. It also needs to produce derivatives that are physically meaningful for control.</p><div class="rule"></div></div>
+<div class="cols2"><div class="prose"><h3>Data and model design</h3><p>I designed six neural network architectures using 401K+ motor operating points, including MLPs, physics-informed neural networks, co-energy networks, ensembles, and Kolmogorov–Arnold Networks (KANs). I compared learned representations against lookup-table baselines.</p><h3>Physics-informed training</h3><p>I incorporated physics-informed losses and magnetic reciprocity constraints to improve physical consistency. Automatic differentiation makes it possible to estimate differential inductance from learned flux maps rather than fitting an unrelated inductance model.</p></div><div class="prose"><h3>Outputs and control applications</h3><p>Flux predictions support electromagnetic torque estimation through the machine's dq-axis torque relationship. Differential inductance describes how flux varies with current, supporting nonlinear control design. I also investigated maximum torque per ampere (MTPA) using learned flux maps.</p><p>Research is ongoing; the dataset size is not a claim about the number of held-out evaluation samples. Numerical performance results and unpublished laboratory plots are intentionally not shown here.</p></div></div>
+<div class="diagram"><svg viewBox="0 0 640 360" role="img" aria-label="Conceptual modeling workflow, not experimental data" style="width:100%;height:auto;padding:5%"><rect class="dg-box " x="100" y="12" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="37" text-anchor="middle">Operating-point dataset</text><text class="dg-label" x="320" y="56" text-anchor="middle">401K+ points</text><path class="dg-wire" d="M320 74v24"/><rect class="dg-box hi" x="100" y="98" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="123" text-anchor="middle">Learned flux model</text><text class="dg-label" x="320" y="142" text-anchor="middle">Six neural architectures</text><path class="dg-wire" d="M320 160v24"/><rect class="dg-box " x="100" y="184" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="209" text-anchor="middle">Physics-informed derivatives</text><text class="dg-label" x="320" y="228" text-anchor="middle">Reciprocity · differential inductance</text><path class="dg-wire" d="M320 246v24"/><rect class="dg-box " x="100" y="270" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="295" text-anchor="middle">Engineering outputs</text><text class="dg-label" x="320" y="314" text-anchor="middle">Flux · torque · control applications</text></svg></div></div></section>
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="cols2">
@@ -82,8 +83,7 @@
           resulting data can be compared against a MATLAB/Simulink model rather than merely described by it.
         </p>
         <p class="mono" style="font-size:.78rem;color:var(--muted);border-left:2px solid var(--line);padding-left:1rem">
-          This is active research. This page describes the scope and method of the work rather than
-          reporting results, which are not yet published.
+          This is active research. The original bench setup is retained below as engineering context; unpublished numerical performance results are not reported.
         </p>
       </div>
 
