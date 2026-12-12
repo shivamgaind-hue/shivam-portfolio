@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CircuitIQ — Agentic Circuit Verification | Shivam Gaind</title>
+<meta name="description" content="A collaborative Columbia engineering project for functional circuit verification beyond traditional ERC." />
+<meta name="theme-color" content="#06080a" />
+<link rel="canonical" href="https://www.shivamgaind.com/work/circuitiq/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="CircuitIQ — Agentic Circuit Verification" />
+<meta property="og:description" content="A collaborative Columbia engineering project for functional circuit verification beyond traditional ERC." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2306080a'/%3E%3Cpath d='M2 16c4 0 4-9 8-9s4 18 8 18 4-9 8-9 4 4 4 4' fill='none' stroke='%233ee0bd' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="/assets/instrument.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="field" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr stuck">
+  <a class="brand" href="/" aria-label="Shivam Gaind — home">
+    <span class="brand-mark" aria-hidden="true">SG</span><span class="brand-name">Shivam Gaind</span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="/#work">Work</a><a href="/#experience">Experience</a><a href="/#timeline">Timeline</a>
+    <a href="/#index">Projects</a><a href="/#contact">Contact</a>
+  </nav>
+  <div style="display:flex;gap:.6rem;align-items:center">
+    <a class="hdr-cta" href="/pdfs/shivam-gaind-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile">
+  <a href="/#work">Work <span>01</span></a><a href="/#experience">Experience <span>02</span></a>
+  <a href="/#timeline">Timeline <span>03</span></a><a href="/#index">Projects <span>04</span></a>
+  <a href="/#contact">Contact <span>05</span></a>
+</nav>
+
+<main id="main"><section class="cs-hero"><div class="wrap"><a class="cs-back" href="/#work">← All work</a><p class="kicker">Agentic engineering · Fall 2026</p><h1>CircuitIQ — Agentic Circuit Verification</h1><p class="sub">I wanted to check what a circuit is supposed to do, not just whether the schematic is electrically connected. CircuitIQ is a collaborative engineering project built around that distinction.</p><div class="cs-meta"><div><span class="k">Role</span><span class="v">Circuit intelligence &amp; orchestration contributor</span></div><div><span class="k">Stack</span><span class="v">Python · KiCad · AI agents</span></div><div><span class="k">Period</span><span class="v">Fall 2026</span></div><div><span class="k">Source</span><span class="v">GitHub</span></div></div></div></section><section class="section"><div class="wrap"><div class="sec-head"><p class="kicker">Problem</p><h2>Passing ERC is not the same as meeting a requirement.</h2><div class="rule"></div></div><div class="prose"><p>While working with KiCad, I noticed that conventional Electrical Rule Checking can identify connection issues without establishing whether the circuit produces its intended output. A voltage divider could be wired correctly and produce 2.5 V even when the requirement is 3.3 V. CircuitIQ brings the intended behavior into the verification process.</p><p>Our team developed a platform that combines circuit extraction, deterministic electrical calculations and agentic analysis. I contributed to circuit intelligence, the agentic architecture and integration.</p></div></div></section><section class="section"><div class="wrap"><div class="sec-head"><p class="kicker">Pipeline</p><h2>From a schematic to a verified finding.</h2><div class="rule"></div></div><div class="diagram"><svg viewBox="0 0 640 360" role="img" aria-label="Conceptual CircuitIQ workflow from schematic extraction to verified findings" style="width:100%;height:auto;padding:5%"><rect class="dg-box " x="100" y="12" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="37" text-anchor="middle">Schematic input</text><text class="dg-label" x="320" y="56" text-anchor="middle">KiCad file or circuit image</text><path class="dg-wire" d="M320 74v24"/><rect class="dg-box hi" x="100" y="98" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="123" text-anchor="middle">Circuit extraction</text><text class="dg-label" x="320" y="142" text-anchor="middle">OCR · symbols · pins · nets</text><path class="dg-wire" d="M320 160v24"/><rect class="dg-box " x="100" y="184" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="209" text-anchor="middle">Analysis &amp; orchestration</text><text class="dg-label" x="320" y="228" text-anchor="middle">Requirements · harnesses · simulation</text><path class="dg-wire" d="M320 246v24"/><rect class="dg-box " x="100" y="270" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="295" text-anchor="middle">Independent verification</text><text class="dg-label" x="320" y="314" text-anchor="middle">Findings · evidence · escalation</text></svg></div><div class="cols2" style="margin-top:2rem"><div class="prose"><h3>Extraction</h3><p>Native KiCad files provide structured schematic information. Screenshot workflows use computer vision and OCR to recover component symbols, pins and labels, map pins to nets, and reconstruct an electrical connectivity graph.</p><h3>Functional analysis</h3><p>Users describe their intended behavior in plain language. The system turns these requirements into checkable tasks, uses deterministic electrical calculations and simulations where applicable, and produces findings supported by circuit evidence.</p></div><div class="prose"><h3>Execution harnesses</h3><p>An L4 meta-harness coordinates a custom deterministic harness, OpenAI Codex and Factory Droid. Different workloads can be dispatched to single-worker, redundant, parallel, or specialist multi-agent configurations.</p><h3>Control plane and verification</h3><p>The centralized control plane handles dynamic dispatch, persistent shared state, execution budgets, and task status (queued, running, completed, verified, failed, timed out or awaiting human review). Independent fan-in verification evaluates worker results before they are accepted; unresolved issues can escalate to a human.</p></div></div></div></section><section class="section"><div class="wrap"><div class="sec-head"><p class="kicker">Source</p><h2>Explore the implementation.</h2><div class="rule"></div></div><div class="prose"><p>The repository includes the implementation, documentation, evaluation workflows and project artifacts. The architecture diagram on this page is conceptual; it is not a screenshot of the application.</p><div class="flag-links"><a class="btn solid" href="https://github.com/shivamgaind-hue/circuit-reviewer" target="_blank" rel="noopener"><span>View GitHub repository ↗</span></a><a class="btn" href="/#work"><span>All projects</span></a></div></div></div></section></main>
+
+<footer class="ftr">
+  <p>© <span class="mono">2026</span> Shivam Gaind</p>
+  <p class="fl">
+    <a href="/">Home</a>
+    <a href="mailto:Shivam.gaind@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/shivam-gaind/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="/pdfs/shivam-gaind-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+  </p>
+</footer>
+
+<script src="/assets/instrument.js"></script>
+</body>
+</html>
