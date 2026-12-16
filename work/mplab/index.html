@@ -47,8 +47,27 @@
 </section>
 
 <section class="section" style="padding-top:0"><div class="wrap"><div class="sec-head"><p class="kicker">Modeling research</p><h2>Learning the machine without losing the physics.</h2><p class="lede">A nonlinear motor model needs to capture how magnetic flux changes with operating conditions. It also needs to produce derivatives that are physically meaningful for control.</p><div class="rule"></div></div>
-<div class="cols2"><div class="prose"><h3>Data and model design</h3><p>I designed six neural network architectures using 401K+ motor operating points, including MLPs, physics-informed neural networks, co-energy networks, ensembles, and Kolmogorov–Arnold Networks (KANs). I compared learned representations against lookup-table baselines.</p><h3>Physics-informed training</h3><p>I incorporated physics-informed losses and magnetic reciprocity constraints to improve physical consistency. Automatic differentiation makes it possible to estimate differential inductance from learned flux maps rather than fitting an unrelated inductance model.</p></div><div class="prose"><h3>Outputs and control applications</h3><p>Flux predictions support electromagnetic torque estimation through the machine's dq-axis torque relationship. Differential inductance describes how flux varies with current, supporting nonlinear control design. I also investigated maximum torque per ampere (MTPA) using learned flux maps.</p><p>Research is ongoing; the dataset size is not a claim about the number of held-out evaluation samples. Numerical performance results and unpublished laboratory plots are intentionally not shown here.</p></div></div>
+<div class="cols2"><div class="prose"><h3>Data and model design</h3><p>I designed six neural network architectures using 401K+ motor operating points, including MLPs, physics-informed neural networks, co-energy networks, ensembles, and Kolmogorov–Arnold Networks (KANs). I compared learned representations against lookup-table baselines.</p><h3>Physics-informed training</h3><p>I incorporated physics-informed losses and magnetic reciprocity constraints to improve physical consistency. Automatic differentiation makes it possible to estimate differential inductance from learned flux maps rather than fitting an unrelated inductance model.</p></div><div class="prose"><h3>Outputs and control applications</h3><p>Flux predictions support electromagnetic torque estimation through the machine's dq-axis torque relationship. Differential inductance describes how flux varies with current, supporting nonlinear control design. I also investigated maximum torque per ampere (MTPA) using learned flux maps.</p><p>Research is ongoing; the dataset size is not a claim about the number of held-out evaluation samples. The presentation below includes experimental evaluation results and Raspberry Pi benchmarks.</p></div></div>
 <div class="diagram"><svg viewBox="0 0 640 360" role="img" aria-label="Conceptual modeling workflow, not experimental data" style="width:100%;height:auto;padding:5%"><rect class="dg-box " x="100" y="12" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="37" text-anchor="middle">Operating-point dataset</text><text class="dg-label" x="320" y="56" text-anchor="middle">401K+ points</text><path class="dg-wire" d="M320 74v24"/><rect class="dg-box hi" x="100" y="98" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="123" text-anchor="middle">Learned flux model</text><text class="dg-label" x="320" y="142" text-anchor="middle">Six neural architectures</text><path class="dg-wire" d="M320 160v24"/><rect class="dg-box " x="100" y="184" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="209" text-anchor="middle">Physics-informed derivatives</text><text class="dg-label" x="320" y="228" text-anchor="middle">Reciprocity · differential inductance</text><path class="dg-wire" d="M320 246v24"/><rect class="dg-box " x="100" y="270" width="440" height="62" rx="4"/><text class="dg-title" x="320" y="295" text-anchor="middle">Engineering outputs</text><text class="dg-label" x="320" y="314" text-anchor="middle">Flux · torque · control applications</text></svg></div></div></section>
+
+<section class="section" id="presentation" aria-labelledby="presentation-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Research presentation · December 2026</p>
+      <h2 id="presentation-title">Learning motor behavior from data</h2>
+      <p class="lede">32 slides covering flux prediction, lookup tables, neural architectures, magnetic reciprocity, grouped evaluation, Raspberry Pi benchmarks, and torque optimization.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="flag-links" style="margin-bottom:1rem">
+      <a class="btn" href="/pdfs/mplab-research-presentation.pdf" target="_blank" rel="noopener"><span>Open presentation (PDF)</span></a>
+      <a class="btn ghost" href="/pdfs/mplab-research-presentation.pdf" download><span>Download PDF</span></a>
+    </div>
+    <object data="/pdfs/mplab-research-presentation.pdf#view=FitH" type="application/pdf" aria-label="MPLab research presentation: 32 slides" style="width:100%;height:clamp(400px,70vh,780px);display:block;border:1px solid var(--line);border-radius:8px;background:#f3f6f8">
+      <p>Your browser does not support embedded PDFs. <a href="/pdfs/mplab-research-presentation.pdf" target="_blank" rel="noopener">Open the research presentation.</a></p>
+    </object>
+  </div>
+</section>
+
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="cols2">
@@ -68,7 +87,7 @@
           resulting data can be compared against a MATLAB/Simulink model rather than merely described by it.
         </p>
         <p class="mono" style="font-size:.78rem;color:var(--muted);border-left:2px solid var(--line);padding-left:1rem">
-          This is active research. The original bench setup is retained below as engineering context; unpublished numerical performance results are not reported.
+          This is active research. The original bench setup is retained below as engineering context; the presentation documents the modeling experiments and findings.
         </p>
       </div>
 
